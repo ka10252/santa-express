@@ -1,0 +1,5 @@
+.env
+.env.*
+.DS_Store
+# 배경음악은 라이선스상 저장소에 넣지 않음 (README 참고)
+web/public/audio/

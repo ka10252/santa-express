@@ -1,0 +1,9 @@
+name = "santaexpress"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "santa-express"
+database_id = "68015106-0a44-4a8f-aad8-ddde524f43ab"
+migrations_dir = "migrations"
